@@ -1,0 +1,2 @@
+Una página en la que se vayan recogiendo las minutas de las reuniones presenciales o
+virtuales que mantengan
