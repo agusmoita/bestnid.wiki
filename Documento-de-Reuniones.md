@@ -1,2 +1,2 @@
-Una página en la que se vayan recogiendo las minutas de las reuniones presenciales o
-virtuales que mantengan
+-Modelo conceptual
+https://www.dropbox.com/s/5mqif4mgajk6uyd/Modelo%20Conceptual.jpg?dl=0
