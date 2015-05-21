@@ -1,4 +1,9 @@
-Una página descriptiva del proyecto que incluya la descripción del mismo, miembros
-(nombres y roles) y cualquier otra información relevante. Es importante que en todo
-momento aparezca claramente el rol de cada miembro, debiéndose actualizar el rol de
-scrum master en la página cada vez que cambie.
+### Descripción
+Una subasta o remate es una venta organizada de un producto basado en la competencia directa, es decir, 
+aquel comprador (postor) que pague la mayor cantidad de dinero o de bienes es quien se quedará con el 
+producto en cuestión.
+Bestnid es considerado un remate, pero un tanto particular. En Bestnid el bien subastado no se adjudica al postor que más dinero haya ofrecido por él, sino que cada postor comunica por qué necesita dicho producto, y el subastador elegirá un ganador.
+
+### Roles y miembros
+* Scrum Master: Castro, Luciano
+* Equipo: Moita, Augusto; Morchio, Ignacio Agustín
