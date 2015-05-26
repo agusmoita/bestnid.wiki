@@ -18,5 +18,5 @@ https://www.dropbox.com/s/5lzv3oe985dtsfi/PGP-2015%20Final.doc?dl=0
 -Riesgos
 https://www.dropbox.com/s/vrju8njmocl0nxb/Riesgos-2015-1.doc?dl=0
 
--interfaz
+-Interfaz
 https://www.dropbox.com/s/7pi9kve36pu4ac8/Dise%C3%B1o%20de%20Interfaces-2015.doc?dl=0
