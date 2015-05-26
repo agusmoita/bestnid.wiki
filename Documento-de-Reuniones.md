@@ -21,3 +21,6 @@ Se analizaron los riesgos que pueden afecetar a la totalidad del proyecto.
 
 ### 20/05/15 Casa de Luciano Castro 16:00 - 18:00
 Realizamos la documentación correspondiente a la Administración de Tratamiento de Riesgos y al Documento de Diseño de Interfaces.
+
+### 23/05/15 Casa de Ignacio Morchio 16:00 - 19:45
+Realizamos la planificación de la primer entrega y comenzamos con el desarrollo del producto.
