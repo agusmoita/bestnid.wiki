@@ -24,3 +24,6 @@ Realizamos la documentación correspondiente a la Administración de Tratamiento
 
 ### 23/05/15 Casa de Ignacio Morchio 16:00 - 19:45
 Realizamos la planificación de la primer entrega y comenzamos con el desarrollo del producto.
+
+### 16/06/15 Casa de Ignacio Morchio 14:30 - 17:30
+Se continuó con el desarrollo de las historias pautadas para la segunda demo.
