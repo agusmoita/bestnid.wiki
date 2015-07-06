@@ -6,7 +6,7 @@ Bestnid es considerado un remate, pero un tanto particular. En Bestnid el bien s
 
 ### Roles y miembros
 * Scrum Master: 
-       * Morchio, Ignacio Agustín
-* Equipo: 
        * Moita, Augusto
+* Equipo: 
        * Castro, Luciano
+       * Morchio, Ignacio Agustín
